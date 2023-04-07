@@ -1,0 +1,88 @@
+qemu -hda /tmp/k2LK8T1608.dsk -m 4 -net none -nographic -monitor null
+PiLo hda1
+Loading............
+Kernel command line: -q run 'narrow-bridge 40 30 0 0'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  419,020,800 loops/s.
+Boot complete.
+Executing 'narrow-bridge 40 30 0 0':
+(narrow-bridge) begin
+(narrow-bridge) Vehicle:    1, prio: norm, direct: l -> r, ticks=  42
+(narrow-bridge) Vehicle:    2, prio: norm, direct: l -> r, ticks=  43
+(narrow-bridge) Vehicle:    3, prio: norm, direct: l -> r, ticks=  53
+(narrow-bridge) Vehicle:    4, prio: norm, direct: l -> r, ticks=  53
+(narrow-bridge) Vehicle:    5, prio: norm, direct: l -> r, ticks=  63
+(narrow-bridge) Vehicle:    6, prio: norm, direct: l -> r, ticks=  63
+(narrow-bridge) Vehicle:    7, prio: norm, direct: l -> r, ticks=  73
+(narrow-bridge) Vehicle:    8, prio: norm, direct: l -> r, ticks=  73
+(narrow-bridge) Vehicle:    9, prio: norm, direct: l -> r, ticks=  83
+(narrow-bridge) Vehicle:   10, prio: norm, direct: l -> r, ticks=  83
+(narrow-bridge) Vehicle:   41, prio: norm, direct: l <- r, ticks=  93
+(narrow-bridge) Vehicle:   42, prio: norm, direct: l <- r, ticks=  93
+(narrow-bridge) Vehicle:   11, prio: norm, direct: l -> r, ticks= 103
+(narrow-bridge) Vehicle:   12, prio: norm, direct: l -> r, ticks= 103
+(narrow-bridge) Vehicle:   43, prio: norm, direct: l <- r, ticks= 113
+(narrow-bridge) Vehicle:   44, prio: norm, direct: l <- r, ticks= 113
+(narrow-bridge) Vehicle:   13, prio: norm, direct: l -> r, ticks= 123
+(narrow-bridge) Vehicle:   14, prio: norm, direct: l -> r, ticks= 123
+(narrow-bridge) Vehicle:   45, prio: norm, direct: l <- r, ticks= 133
+(narrow-bridge) Vehicle:   46, prio: norm, direct: l <- r, ticks= 133
+(narrow-bridge) Vehicle:   15, prio: norm, direct: l -> r, ticks= 143
+(narrow-bridge) Vehicle:   16, prio: norm, direct: l -> r, ticks= 143
+(narrow-bridge) Vehicle:   47, prio: norm, direct: l <- r, ticks= 153
+(narrow-bridge) Vehicle:   48, prio: norm, direct: l <- r, ticks= 153
+(narrow-bridge) Vehicle:   17, prio: norm, direct: l -> r, ticks= 163
+(narrow-bridge) Vehicle:   18, prio: norm, direct: l -> r, ticks= 163
+(narrow-bridge) Vehicle:   49, prio: norm, direct: l <- r, ticks= 173
+(narrow-bridge) Vehicle:   50, prio: norm, direct: l <- r, ticks= 173
+(narrow-bridge) Vehicle:   19, prio: norm, direct: l -> r, ticks= 183
+(narrow-bridge) Vehicle:   20, prio: norm, direct: l -> r, ticks= 183
+(narrow-bridge) Vehicle:   51, prio: norm, direct: l <- r, ticks= 193
+(narrow-bridge) Vehicle:   52, prio: norm, direct: l <- r, ticks= 193
+(narrow-bridge) Vehicle:   21, prio: norm, direct: l -> r, ticks= 203
+(narrow-bridge) Vehicle:   22, prio: norm, direct: l -> r, ticks= 203
+(narrow-bridge) Vehicle:   53, prio: norm, direct: l <- r, ticks= 213
+(narrow-bridge) Vehicle:   54, prio: norm, direct: l <- r, ticks= 213
+(narrow-bridge) Vehicle:   23, prio: norm, direct: l -> r, ticks= 223
+(narrow-bridge) Vehicle:   24, prio: norm, direct: l -> r, ticks= 223
+(narrow-bridge) Vehicle:   55, prio: norm, direct: l <- r, ticks= 233
+(narrow-bridge) Vehicle:   56, prio: norm, direct: l <- r, ticks= 233
+(narrow-bridge) Vehicle:   25, prio: norm, direct: l -> r, ticks= 243
+(narrow-bridge) Vehicle:   26, prio: norm, direct: l -> r, ticks= 243
+(narrow-bridge) Vehicle:   57, prio: norm, direct: l <- r, ticks= 253
+(narrow-bridge) Vehicle:   58, prio: norm, direct: l <- r, ticks= 253
+(narrow-bridge) Vehicle:   27, prio: norm, direct: l -> r, ticks= 263
+(narrow-bridge) Vehicle:   28, prio: norm, direct: l -> r, ticks= 263
+(narrow-bridge) Vehicle:   59, prio: norm, direct: l <- r, ticks= 273
+(narrow-bridge) Vehicle:   60, prio: norm, direct: l <- r, ticks= 273
+(narrow-bridge) Vehicle:   29, prio: norm, direct: l -> r, ticks= 283
+(narrow-bridge) Vehicle:   30, prio: norm, direct: l -> r, ticks= 283
+(narrow-bridge) Vehicle:   61, prio: norm, direct: l <- r, ticks= 293
+(narrow-bridge) Vehicle:   62, prio: norm, direct: l <- r, ticks= 293
+(narrow-bridge) Vehicle:   31, prio: norm, direct: l -> r, ticks= 303
+(narrow-bridge) Vehicle:   32, prio: norm, direct: l -> r, ticks= 303
+(narrow-bridge) Vehicle:   63, prio: norm, direct: l <- r, ticks= 313
+(narrow-bridge) Vehicle:   64, prio: norm, direct: l <- r, ticks= 313
+(narrow-bridge) Vehicle:   33, prio: norm, direct: l -> r, ticks= 323
+(narrow-bridge) Vehicle:   34, prio: norm, direct: l -> r, ticks= 323
+(narrow-bridge) Vehicle:   65, prio: norm, direct: l <- r, ticks= 333
+(narrow-bridge) Vehicle:   66, prio: norm, direct: l <- r, ticks= 333
+(narrow-bridge) Vehicle:   35, prio: norm, direct: l -> r, ticks= 343
+(narrow-bridge) Vehicle:   36, prio: norm, direct: l -> r, ticks= 343
+(narrow-bridge) Vehicle:   67, prio: norm, direct: l <- r, ticks= 353
+(narrow-bridge) Vehicle:   68, prio: norm, direct: l <- r, ticks= 353
+(narrow-bridge) Vehicle:   37, prio: norm, direct: l -> r, ticks= 363
+(narrow-bridge) Vehicle:   38, prio: norm, direct: l -> r, ticks= 363
+(narrow-bridge) Vehicle:   69, prio: norm, direct: l <- r, ticks= 373
+(narrow-bridge) Vehicle:   70, prio: norm, direct: l <- r, ticks= 373
+(narrow-bridge) Vehicle:   39, prio: norm, direct: l -> r, ticks= 383
+(narrow-bridge) Vehicle:   40, prio: norm, direct: l -> r, ticks= 383
+(narrow-bridge) end
+Execution of 'narrow-bridge 40 30 0 0' complete.
+Timer: 393 ticks
+Thread: 0 idle ticks, 393 kernel ticks, 0 user ticks
+Console: 5316 characters output
+Keyboard: 0 keys pressed
+Powering off...

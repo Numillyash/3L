@@ -1,0 +1,66 @@
+qemu -hda /tmp/s8Jjc_blHS.dsk -m 4 -net none -nographic -monitor null
+PiLo hda1
+Loading............
+Kernel command line: -q run 'narrow-bridge 7 23 17 1'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  419,430,400 loops/s.
+Boot complete.
+Executing 'narrow-bridge 7 23 17 1':
+(narrow-bridge) begin
+(narrow-bridge) Vehicle:    1, prio: norm, direct: l -> r, ticks=  54
+(narrow-bridge) Vehicle:    2, prio: norm, direct: l -> r, ticks=  54
+(narrow-bridge) Vehicle:   31, prio: emer, direct: l -> r, ticks=  65
+(narrow-bridge) Vehicle:   32, prio: emer, direct: l -> r, ticks=  65
+(narrow-bridge) Vehicle:   33, prio: emer, direct: l -> r, ticks=  75
+(narrow-bridge) Vehicle:   34, prio: emer, direct: l -> r, ticks=  75
+(narrow-bridge) Vehicle:   35, prio: emer, direct: l -> r, ticks=  85
+(narrow-bridge) Vehicle:   36, prio: emer, direct: l -> r, ticks=  85
+(narrow-bridge) Vehicle:   37, prio: emer, direct: l -> r, ticks=  95
+(narrow-bridge) Vehicle:   38, prio: emer, direct: l -> r, ticks=  95
+(narrow-bridge) Vehicle:   39, prio: emer, direct: l -> r, ticks= 105
+(narrow-bridge) Vehicle:   40, prio: emer, direct: l -> r, ticks= 105
+(narrow-bridge) Vehicle:   41, prio: emer, direct: l -> r, ticks= 115
+(narrow-bridge) Vehicle:   42, prio: emer, direct: l -> r, ticks= 115
+(narrow-bridge) Vehicle:   43, prio: emer, direct: l -> r, ticks= 125
+(narrow-bridge) Vehicle:   44, prio: emer, direct: l -> r, ticks= 125
+(narrow-bridge) Vehicle:   45, prio: emer, direct: l -> r, ticks= 135
+(narrow-bridge) Vehicle:   46, prio: emer, direct: l -> r, ticks= 135
+(narrow-bridge) Vehicle:   48, prio: emer, direct: l <- r, ticks= 145
+(narrow-bridge) Vehicle:    8, prio: norm, direct: l <- r, ticks= 145
+(narrow-bridge) Vehicle:   47, prio: emer, direct: l -> r, ticks= 155
+(narrow-bridge) Vehicle:    3, prio: norm, direct: l -> r, ticks= 155
+(narrow-bridge) Vehicle:    9, prio: norm, direct: l <- r, ticks= 165
+(narrow-bridge) Vehicle:   10, prio: norm, direct: l <- r, ticks= 165
+(narrow-bridge) Vehicle:   11, prio: norm, direct: l <- r, ticks= 175
+(narrow-bridge) Vehicle:   12, prio: norm, direct: l <- r, ticks= 175
+(narrow-bridge) Vehicle:   13, prio: norm, direct: l <- r, ticks= 185
+(narrow-bridge) Vehicle:   14, prio: norm, direct: l <- r, ticks= 185
+(narrow-bridge) Vehicle:   15, prio: norm, direct: l <- r, ticks= 195
+(narrow-bridge) Vehicle:   16, prio: norm, direct: l <- r, ticks= 195
+(narrow-bridge) Vehicle:   17, prio: norm, direct: l <- r, ticks= 205
+(narrow-bridge) Vehicle:   18, prio: norm, direct: l <- r, ticks= 205
+(narrow-bridge) Vehicle:   19, prio: norm, direct: l <- r, ticks= 215
+(narrow-bridge) Vehicle:   20, prio: norm, direct: l <- r, ticks= 215
+(narrow-bridge) Vehicle:   21, prio: norm, direct: l <- r, ticks= 225
+(narrow-bridge) Vehicle:   22, prio: norm, direct: l <- r, ticks= 225
+(narrow-bridge) Vehicle:   23, prio: norm, direct: l <- r, ticks= 235
+(narrow-bridge) Vehicle:   24, prio: norm, direct: l <- r, ticks= 235
+(narrow-bridge) Vehicle:   25, prio: norm, direct: l <- r, ticks= 245
+(narrow-bridge) Vehicle:   26, prio: norm, direct: l <- r, ticks= 245
+(narrow-bridge) Vehicle:   27, prio: norm, direct: l <- r, ticks= 255
+(narrow-bridge) Vehicle:   28, prio: norm, direct: l <- r, ticks= 255
+(narrow-bridge) Vehicle:    4, prio: norm, direct: l -> r, ticks= 265
+(narrow-bridge) Vehicle:    5, prio: norm, direct: l -> r, ticks= 265
+(narrow-bridge) Vehicle:   29, prio: norm, direct: l <- r, ticks= 275
+(narrow-bridge) Vehicle:   30, prio: norm, direct: l <- r, ticks= 275
+(narrow-bridge) Vehicle:    6, prio: norm, direct: l -> r, ticks= 285
+(narrow-bridge) Vehicle:    7, prio: norm, direct: l -> r, ticks= 285
+(narrow-bridge) end
+Execution of 'narrow-bridge 7 23 17 1' complete.
+Timer: 295 ticks
+Thread: 0 idle ticks, 295 kernel ticks, 0 user ticks
+Console: 3776 characters output
+Keyboard: 0 keys pressed
+Powering off...
