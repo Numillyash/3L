@@ -1,0 +1,1406 @@
+qemu -hda /tmp/xAiTJ1bm_I.dsk -m 4 -net none -nographic -monitor null
+PiLo hda1
+Loading............
+Kernel command line: -q run 'bear 5 5'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  417,382,400 loops/s.
+Boot complete.
+Executing 'bear 5 5':
+(bear) begin
+(bear) Ognev created.
+
+Ognev is going to sleep. Wake up ASAP
+(bear) Student 1 created.
+
+(bear) Student 2 created.
+
+(bear) Student 3 created.
+
+(bear) Student 4 created.
+
+(bear) Student 5 created.
+
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 5 want to hand in laba.
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 4 want to hand in laba.
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 2 want to hand in laba.
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 4 want to hand in laba.
+Student 4 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 5 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 1 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 5 want to hand in laba.
+Student 5 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 want to hand in laba.
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 3 want to hand in laba.
+Student 3 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 3 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 want to hand in laba.
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 4 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+Student 3 want to hand in laba.
+Student 3 waits
+Student 1 want to hand in laba.
+Student 1 waits
+Student 4 want to hand in laba.
+Student 4 waits
+Student 5 want to hand in laba.
+Student 5 waits
+Student 2 want to hand in laba.
+Student 2 waits
+Ognev had fucked all students
+Ognev is going to sleep. Wake up ASAP
+Student 3 got his turn, fuck this slow Ognev
+Student 3 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 1 more students of 5 max auditory capacity
+Student 1 got his turn, fuck this slow Ognev
+Student 1 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 2 more students of 5 max auditory capacity
+Student 4 got his turn, fuck this slow Ognev
+Student 4 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 3 more students of 5 max auditory capacity
+Student 5 got his turn, fuck this slow Ognev
+Student 5 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 4 more students of 5 max auditory capacity
+Student 2 got his turn, fuck this slow Ognev
+Student 2 had got a try. 
+Now he is going to make new additional work. 
+Ognev have to cancel 5 more students of 5 max auditory capacity
+Student 2 is waking up Ognev
+Ognev is checking the laba. DO NOT DISTURB Ognev
+(bear) PASS
+(bear) end
+Execution of 'bear 5 5' complete.
+Timer: 544 ticks
+Thread: 0 idle ticks, 544 kernel ticks, 0 user ticks
+Console: 53383 characters output
+Keyboard: 0 keys pressed
+Powering off...
